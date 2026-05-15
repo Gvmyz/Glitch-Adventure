@@ -1,0 +1,11 @@
+version: '3'
+
+services:
+  gameserver:
+    build: .
+    container_name: gameserver
+    ports:
+      - "8080:8080/udp"
+    restart: unless-stopped
+    environment:
+      - DOTNET_EnableDiagnostics=0

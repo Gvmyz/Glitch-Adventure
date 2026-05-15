@@ -1,0 +1,2756 @@
+fileFormatVersion: 2
+guid: 78b77570a7a294e41831d6cdd0561fde
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 16
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 638731554434109759
+  textureAssetName: 
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: TornadoStatic_96x96_WithoutBG_Frame_0
+    originalName: 
+    pivot: {x: 0.5555557, y: -2.8}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 332
+      y: 735
+      width: 9
+      height: 5
+    spriteID: abf208a333cb64c4994746f24b5b1761
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 279, y: 700}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_1
+    originalName: 
+    pivot: {x: 0.39999992, y: -2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 332
+      y: 720
+      width: 10
+      height: 7
+    spriteID: 23384d234602bd44db03f084401386f2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 278, y: 685}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_2
+    originalName: 
+    pivot: {x: 0.49999994, y: -1.5555556}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 332
+      y: 703
+      width: 14
+      height: 9
+    spriteID: 3519c55d120134c47bc2c516b7768e52
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 668}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_3
+    originalName: 
+    pivot: {x: 0.49999994, y: -1.5}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 329
+      y: 770
+      width: 14
+      height: 10
+    spriteID: bf0b728966024184f9531c96a90bddc6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 278, y: 734}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_4
+    originalName: 
+    pivot: {x: 0.5333334, y: -0.92857146}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 329
+      y: 748
+      width: 15
+      height: 14
+    spriteID: 3ae140c36ad56e0408e0ace7ca92a644
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 279, y: 714}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_5
+    originalName: 
+    pivot: {x: 0.5294118, y: -1.0714285}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 327
+      y: 846
+      width: 17
+      height: 14
+    spriteID: ea834d7060ba65c41a5af5e57738e95e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 278, y: 810}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_6
+    originalName: 
+    pivot: {x: 0.5294118, y: -0.68421054}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 990
+      width: 17
+      height: 19
+    spriteID: d95b87f622c83ee4b9d04947b2b5069b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 244, y: 956}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_7
+    originalName: 
+    pivot: {x: 0.5263157, y: -0.7}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 325
+      y: 885
+      width: 19
+      height: 20
+    spriteID: 8f72a716763b8564d870a0982628180f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 277, y: 850}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_8
+    originalName: 
+    pivot: {x: 0.5238096, y: -0.56521744}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 325
+      y: 923
+      width: 21
+      height: 23
+    spriteID: b09334ee5d242bb4896b9d8531312139
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 278, y: 889}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_9
+    originalName: 
+    pivot: {x: 0.50000006, y: -0.52}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 957
+      width: 22
+      height: 25
+    spriteID: 0370e61cd15c6474f97ae0c22ecca376
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 246, y: 923}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_10
+    originalName: 
+    pivot: {x: 0.5, y: -0.5384615}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 923
+      width: 24
+      height: 26
+    spriteID: fa1ca3e4052c0ef48879113cdef184de
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 247, y: 888}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_11
+    originalName: 
+    pivot: {x: 0.5, y: -0.43333337}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 885
+      width: 24
+      height: 30
+    spriteID: 702645d7e9cc33646a304ae2cf8dc3d0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 247, y: 851}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_12
+    originalName: 
+    pivot: {x: 0.49999997, y: -0.45161286}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 846
+      width: 26
+      height: 31
+    spriteID: 0a876859741b13345bf4decf15817506
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 248, y: 811}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_13
+    originalName: 
+    pivot: {x: 0.50000006, y: -0.4117647}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 748
+      width: 28
+      height: 34
+    spriteID: c60a891c37b2bd044a599a192e536663
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 249, y: 713}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_14
+    originalName: 
+    pivot: {x: 0.48275867, y: -0.3888889}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 479
+      y: 4
+      width: 29
+      height: 36
+    spriteID: 13aa6a01410483944b8e90667411ba44
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 435, y: -31}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_15
+    originalName: 
+    pivot: {x: 0.48387095, y: -0.4054054}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 703
+      width: 31
+      height: 37
+    spriteID: 78f315e91ca8f084785a41e191c235b9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 250, y: 667}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_16
+    originalName: 
+    pivot: {x: 0.49999997, y: -0.30952382}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 544
+      width: 32
+      height: 42
+    spriteID: b4e276fd253d95945afbbc68e912ee89
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 251, y: 510}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_17
+    originalName: 
+    pivot: {x: 0.49999997, y: -0.29545456}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 492
+      width: 32
+      height: 44
+    spriteID: 02699ec3ba596d04098c359e7931aee9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 251, y: 458}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_18
+    originalName: 
+    pivot: {x: 0.50000006, y: -0.27659574}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 397
+      width: 34
+      height: 47
+    spriteID: 0411786a2a4388445b37e45229dd969e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 252, y: 363}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_19
+    originalName: 
+    pivot: {x: 0.5, y: -0.29166666}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 341
+      width: 36
+      height: 48
+    spriteID: 8037564b2d82ff1439cf4a4900e1f7f3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 253, y: 306}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_20
+    originalName: 
+    pivot: {x: 0.48648646, y: -0.25}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 281
+      width: 37
+      height: 52
+    spriteID: 9a5e33847bda480478da3f62b123078f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 253, y: 247}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_21
+    originalName: 
+    pivot: {x: 0.4871795, y: -0.26415095}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 173
+      width: 39
+      height: 53
+    spriteID: 379c415ecf49db9459463a210797d8e1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 254, y: 138}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_22
+    originalName: 
+    pivot: {x: 0.4871795, y: -0.23214287}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 109
+      width: 39
+      height: 56
+    spriteID: 612b0ab4154169045b50541d6760faa7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 254, y: 75}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_23
+    originalName: 
+    pivot: {x: 0.4878049, y: -0.2631579}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 244
+      y: 4
+      width: 41
+      height: 57
+    spriteID: 91f4ea95b6284c648b48bcccab2acbdb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 206, y: -32}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_24
+    originalName: 
+    pivot: {x: 0.48837212, y: -0.21311477}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 652
+      width: 43
+      height: 61
+    spriteID: f237998d2b539b148834f9598a87cb6f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 147, y: 618}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_25
+    originalName: 
+    pivot: {x: 0.4888889, y: -0.22222222}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 388
+      width: 45
+      height: 63
+    spriteID: 741cac44b2777ba4bb463436d9988d4f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 148, y: 353}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_26
+    originalName: 
+    pivot: {x: 0.4888889, y: -0.21212122}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 314
+      width: 45
+      height: 66
+    spriteID: a3a85743705f9ed4ea34cc174fd44977
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 148, y: 279}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_27
+    originalName: 
+    pivot: {x: 0.4791667, y: -0.22388059}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 893
+      width: 48
+      height: 67
+    spriteID: df5809337d516be468d79bf045ba9193
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 90, y: 857}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_28
+    originalName: 
+    pivot: {x: 0.48979592, y: -0.21428572}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 844
+      width: 49
+      height: 70
+    spriteID: 1608fbff84a032646aba9537174e96af
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 34, y: 808}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_29
+    originalName: 
+    pivot: {x: 0.48, y: -0.18918918}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 85
+      width: 50
+      height: 74
+    spriteID: b9831b086e1e450448791023e9eb9bbd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 91, y: 50}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_30
+    originalName: 
+    pivot: {x: 0.48076928, y: -0.18421051}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 258
+      width: 52
+      height: 76
+    spriteID: 16b9c0fc4686eb94c90e6ca132df8083
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -29, y: 223}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_31
+    originalName: 
+    pivot: {x: 0.47169816, y: -0.17721517}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 87
+      width: 53
+      height: 79
+    spriteID: aff0e3e1ba8d38040b490ad1aa6b0a58
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -29, y: 52}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_32
+    originalName: 
+    pivot: {x: 0.48148146, y: -0.20833334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 508
+      width: 54
+      height: 72
+    spriteID: 9c0222668b8357a409f2748846911e89
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -28, y: 472}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_33
+    originalName: 
+    pivot: {x: 0.4339623, y: -0.2027027}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 426
+      width: 53
+      height: 74
+    spriteID: 42fac1491f41b0e4eb04640257012bf4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -31, y: 390}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_34
+    originalName: 
+    pivot: {x: 0.44444445, y: -0.18421051}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 174
+      width: 54
+      height: 76
+    spriteID: 1ee133df68744494b8f4f69194768a1b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -30, y: 139}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_35
+    originalName: 
+    pivot: {x: 0.4464286, y: -0.18666665}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 56
+      height: 75
+    spriteID: 2f466c96fc86ba245abece41c6b13137
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -29, y: -31}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_36
+    originalName: 
+    pivot: {x: 0.53191495, y: -0.16455697}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 257
+      width: 47
+      height: 79
+    spriteID: b4cd3e43c1866a94692351a1cc0469ed
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 35, y: 223}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_37
+    originalName: 
+    pivot: {x: 0.5208334, y: -0.2027027}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 597
+      width: 48
+      height: 74
+    spriteID: 8c6d7b6575605ba4690c99b1fc9b9da2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 35, y: 561}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_38
+    originalName: 
+    pivot: {x: 0.48936173, y: -0.16666667}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 344
+      width: 47
+      height: 78
+    spriteID: 923133be8d5c3fc4d90f3bfdf8bb5677
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 33, y: 310}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_39
+    originalName: 
+    pivot: {x: 0.5, y: -0.17721517}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 925
+      width: 48
+      height: 79
+    spriteID: bccff368d1f16884796e360d84b9a24f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -30, y: 890}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_40
+    originalName: 
+    pivot: {x: 0.5, y: -0.17105263}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 841
+      width: 50
+      height: 76
+    spriteID: 570ce031cdc1f5641898f351e6fd484b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -29, y: 807}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_41
+    originalName: 
+    pivot: {x: 0.49999997, y: -0.18421051}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 342
+      width: 52
+      height: 76
+    spriteID: 7d56120b299285e4ca2769fdc1588806
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -28, y: 307}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_42
+    originalName: 
+    pivot: {x: 0.4583333, y: -0.16250001}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 670
+      width: 48
+      height: 80
+    spriteID: cab4de9012cdb664bb9f3f73c00695c3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -32, y: 636}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_43
+    originalName: 
+    pivot: {x: 0.45098042, y: -0.1780822}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 4
+      width: 51
+      height: 73
+    spriteID: 30723fdadff713c429500daec5b0f290
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 90, y: -30}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_44
+    originalName: 
+    pivot: {x: 0.48979592, y: -0.17105263}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 89
+      width: 49
+      height: 76
+    spriteID: 422281674c8e1f44b9437589f3525fcf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 34, y: 55}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_45
+    originalName: 
+    pivot: {x: 0.48979592, y: -0.2027027}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 430
+      width: 49
+      height: 74
+    spriteID: 6292652a891e5a24092b81c7c2d0cf58
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 34, y: 394}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_46
+    originalName: 
+    pivot: {x: 0.48076928, y: -0.18918918}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 588
+      width: 52
+      height: 74
+    spriteID: 8d25ef74624d1c84298b446fa64e254e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -29, y: 553}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_47
+    originalName: 
+    pivot: {x: 0.53061223, y: -0.18181817}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 4
+      width: 49
+      height: 77
+    spriteID: 7c6c7f0a4e68c9e40bb2b9eca06b8707
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 36, y: -31}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_48
+    originalName: 
+    pivot: {x: 0.5294118, y: -0.20289855}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 248
+      width: 51
+      height: 69
+    spriteID: 6c6a5a92127e83b44900c12f1cbdd4de
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 94, y: 213}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_49
+    originalName: 
+    pivot: {x: 0.56, y: -0.1780822}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 167
+      width: 50
+      height: 73
+    spriteID: 7fda51fd85022ea4f81e2341ab4fc361
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 95, y: 133}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_50
+    originalName: 
+    pivot: {x: 0.54901963, y: -0.18666665}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 758
+      width: 51
+      height: 75
+    spriteID: 12b022c9b743866419fe161d0a1e26c1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -26, y: 723}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_51
+    originalName: 
+    pivot: {x: 0.5, y: -0.1780822}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 405
+      width: 46
+      height: 73
+    spriteID: 4e4d3c92e18d873418868658b862962f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 90, y: 371}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_52
+    originalName: 
+    pivot: {x: 0.54545456, y: -0.16883117}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 922
+      width: 44
+      height: 77
+    spriteID: 411d49101161bc5498cadb5c2ec2656e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 34, y: 888}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_53
+    originalName: 
+    pivot: {x: 0.50000006, y: -0.17948718}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 228
+      width: 40
+      height: 78
+    spriteID: 726796f2fc1a435478289ee82c55c622
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 146, y: 193}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_54
+    originalName: 
+    pivot: {x: 0.5, y: -0.17333333}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 145
+      width: 42
+      height: 75
+    spriteID: 4d76e49ba852a4c4fab41f7445edc4dd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 147, y: 111}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_55
+    originalName: 
+    pivot: {x: 0.5, y: -0.19999999}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 736
+      width: 44
+      height: 75
+    spriteID: df4c293ea0bdf4b4ba65587291005f7c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 89, y: 700}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_56
+    originalName: 
+    pivot: {x: 0.5, y: -0.16883117}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 679
+      width: 46
+      height: 77
+    spriteID: e194fc59dfb215240b8be58f3ca72d8d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 33, y: 645}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_57
+    originalName: 
+    pivot: {x: 0.48936173, y: -0.19480519}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 512
+      width: 47
+      height: 77
+    spriteID: 369eb532ba8b7044daf77cac99ac4567
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 33, y: 476}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_58
+    originalName: 
+    pivot: {x: 0.48979592, y: -0.18421051}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 173
+      width: 49
+      height: 76
+    spriteID: 8447c735d062ad04592ffeb55f77c7b6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 34, y: 138}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_59
+    originalName: 
+    pivot: {x: 0.5348838, y: -0.17948718}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 486
+      width: 43
+      height: 78
+    spriteID: a5f8b77152d618345b46365d79ee4be2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 90, y: 451}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_60
+    originalName: 
+    pivot: {x: 0.53333336, y: -0.18918918}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 572
+      width: 45
+      height: 74
+    spriteID: 41565fe8896ae5b46a6298d7ee319fa8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 91, y: 537}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_61
+    originalName: 
+    pivot: {x: 0.53333336, y: -0.2162162}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 654
+      width: 45
+      height: 74
+    spriteID: e26e0126660ebf649861516bf88fcfbc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 91, y: 617}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_62
+    originalName: 
+    pivot: {x: 0.53191495, y: -0.25}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 325
+      width: 47
+      height: 72
+    spriteID: 417bf3749032d9946b31d02acd597915
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 92, y: 286}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_63
+    originalName: 
+    pivot: {x: 0.5416666, y: -0.2777778}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 764
+      width: 48
+      height: 72
+    spriteID: 0ed0ee3eede9c01468eaf0ecd7de44c9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 36, y: 723}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_64
+    originalName: 
+    pivot: {x: 0.53999996, y: -0.33333334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 819
+      width: 50
+      height: 66
+    spriteID: 590411ae7fceff844af131abf705bf89
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 94, y: 776}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_65
+    originalName: 
+    pivot: {x: 0.54901963, y: -0.38709676}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 75
+      width: 51
+      height: 62
+    spriteID: 75ba813a15694fc458d9bc21507a4ee3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 154, y: 30}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_66
+    originalName: 
+    pivot: {x: 0.53846157, y: -0.41269845}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 4
+      width: 52
+      height: 63
+    spriteID: 102cf24e219dbc44d9b44ee1017f0a5d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 154, y: -43}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_67
+    originalName: 
+    pivot: {x: 0.4545455, y: -0.4827586}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 782
+      width: 44
+      height: 58
+    spriteID: 20bace3b0c00752488990a47ae6c2195
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 146, y: 733}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_68
+    originalName: 
+    pivot: {x: 0.45652175, y: -0.5172414}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 525
+      width: 46
+      height: 58
+    spriteID: 1fef8b662afab4642b0b2be98eeadb08
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 147, y: 474}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_69
+    originalName: 
+    pivot: {x: 0.46808508, y: -0.56896555}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 459
+      width: 47
+      height: 58
+    spriteID: 0d0e276f0328bea499caeb38a7da3f31
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 148, y: 405}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_70
+    originalName: 
+    pivot: {x: 0.46, y: -0.6415094}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 591
+      width: 50
+      height: 53
+    spriteID: 6f85d0eeba94bfc4e84b2d11cff6531a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 149, y: 536}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_71
+    originalName: 
+    pivot: {x: 0.46938777, y: -0.6792453}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 721
+      width: 49
+      height: 53
+    spriteID: 4857c14ff0468a1469a4c34bea9f88a4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 149, y: 664}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_72
+    originalName: 
+    pivot: {x: 0.46938777, y: -0.74509805}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 905
+      width: 49
+      height: 51
+    spriteID: 9d79005e44cfec24ebe4a80ac54896e3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 149, y: 846}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_73
+    originalName: 
+    pivot: {x: 0.46153846, y: -0.8367347}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 848
+      width: 52
+      height: 49
+    spriteID: cf824952e194f5d49ab42f9b04e8817f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 150, y: 786}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_74
+    originalName: 
+    pivot: {x: 0.5, y: -0.8235294}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 125
+      y: 968
+      width: 50
+      height: 51
+    spriteID: 65e062bdc45fd8248ad9cb113969cddb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 92, y: 905}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_75
+    originalName: 
+    pivot: {x: 0.49999997, y: -0.97777784}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 184
+      y: 964
+      width: 52
+      height: 45
+    spriteID: db307e6775b99e64d9417fe219911301
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 152, y: 899}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_76
+    originalName: 
+    pivot: {x: 0.47058824, y: -1.0222223}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 56
+      width: 51
+      height: 45
+    spriteID: 9f34310420a91c343b278b82256aaf7c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 259, y: -11}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_77
+    originalName: 
+    pivot: {x: 0.47169816, y: -1.1136365}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 4
+      width: 53
+      height: 44
+    spriteID: d6081f3f9b8e4f24399e2c580796b02c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 260, y: -66}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_78
+    originalName: 
+    pivot: {x: 0.47169816, y: -1.2820513}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 234
+      width: 53
+      height: 39
+    spriteID: 1836ca67da613e746827bf2e4950b771
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 260, y: 163}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_79
+    originalName: 
+    pivot: {x: 0.4545455, y: -1.4054054}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 416
+      y: 4
+      width: 55
+      height: 37
+    spriteID: b6c97fe94c541b6428cbca8c3bcd0e28
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 383, y: -69}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_80
+    originalName: 
+    pivot: {x: 0.44444445, y: -1.4210526}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 354
+      y: 4
+      width: 54
+      height: 38
+    spriteID: 11e2114a682d23a48b52ed5dcf2634ff
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 320, y: -71}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_81
+    originalName: 
+    pivot: {x: 0.43636364, y: -1.8387096}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 416
+      y: 49
+      width: 55
+      height: 31
+    spriteID: 7645895acce3f4b4dbf7b7c6f4905265
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 382, y: -29}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_82
+    originalName: 
+    pivot: {x: 0.55555564, y: -1.8125}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 452
+      width: 45
+      height: 32
+    spriteID: 67455c2f4a48a7841b855a4ac93752a7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 260, y: 373}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_83
+    originalName: 
+    pivot: {x: 0.5434783, y: -2.0689657}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 630
+      width: 46
+      height: 29
+    spriteID: 86a103f5424e24a409f9d0dfcb6d1a52
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 260, y: 549}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_84
+    originalName: 
+    pivot: {x: 0.5416666, y: -2.2142856}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 594
+      width: 48
+      height: 28
+    spriteID: 71dbbf16b7ff480438b96328db7c4d23
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 261, y: 511}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_85
+    originalName: 
+    pivot: {x: 0.46511632, y: -2.3214285}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 667
+      width: 43
+      height: 28
+    spriteID: 0cd25c33aad85de43916a243c2530903
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 255, y: 581}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_86
+    originalName: 
+    pivot: {x: 0.46511632, y: -3.1904764}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 790
+      width: 43
+      height: 21
+    spriteID: d7180ed07a0adda4aadc5443a2cf6771
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 255, y: 702}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_87
+    originalName: 
+    pivot: {x: 0.4666667, y: -3.578947}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 293
+      y: 819
+      width: 45
+      height: 19
+    spriteID: 532b6cc3964e14f438ef6fa58151a2fd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 256, y: 730}
+  - name: TornadoStatic_96x96_WithoutBG_Frame_88
+    originalName: 
+    pivot: {x: -0.31578946, y: -7.888889}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 327
+      y: 868
+      width: 19
+      height: 9
+    spriteID: b5d0f5099773b074d95328c98fb69bbc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 263, y: 776}
+  spriteSheetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    guid: -1073063120
+    name: TornadoStatic_96x96_WithoutBG
+    layerFlags: 0
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: TornadoStatic_96x96_WithoutBG_Frame_0
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: abf208a333cb64c4994746f24b5b1761
+    - name: TornadoStatic_96x96_WithoutBG_Frame_1
+      frameIndex: 1
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 23384d234602bd44db03f084401386f2
+    - name: TornadoStatic_96x96_WithoutBG_Frame_2
+      frameIndex: 2
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 3519c55d120134c47bc2c516b7768e52
+    - name: TornadoStatic_96x96_WithoutBG_Frame_3
+      frameIndex: 3
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: bf0b728966024184f9531c96a90bddc6
+    - name: TornadoStatic_96x96_WithoutBG_Frame_4
+      frameIndex: 4
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 3ae140c36ad56e0408e0ace7ca92a644
+    - name: TornadoStatic_96x96_WithoutBG_Frame_5
+      frameIndex: 5
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: ea834d7060ba65c41a5af5e57738e95e
+    - name: TornadoStatic_96x96_WithoutBG_Frame_6
+      frameIndex: 6
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: d95b87f622c83ee4b9d04947b2b5069b
+    - name: TornadoStatic_96x96_WithoutBG_Frame_7
+      frameIndex: 7
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 8f72a716763b8564d870a0982628180f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_8
+      frameIndex: 8
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: b09334ee5d242bb4896b9d8531312139
+    - name: TornadoStatic_96x96_WithoutBG_Frame_9
+      frameIndex: 9
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 0370e61cd15c6474f97ae0c22ecca376
+    - name: TornadoStatic_96x96_WithoutBG_Frame_10
+      frameIndex: 10
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: fa1ca3e4052c0ef48879113cdef184de
+    - name: TornadoStatic_96x96_WithoutBG_Frame_11
+      frameIndex: 11
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 702645d7e9cc33646a304ae2cf8dc3d0
+    - name: TornadoStatic_96x96_WithoutBG_Frame_12
+      frameIndex: 12
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 0a876859741b13345bf4decf15817506
+    - name: TornadoStatic_96x96_WithoutBG_Frame_13
+      frameIndex: 13
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: c60a891c37b2bd044a599a192e536663
+    - name: TornadoStatic_96x96_WithoutBG_Frame_14
+      frameIndex: 14
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 13aa6a01410483944b8e90667411ba44
+    - name: TornadoStatic_96x96_WithoutBG_Frame_15
+      frameIndex: 15
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 78f315e91ca8f084785a41e191c235b9
+    - name: TornadoStatic_96x96_WithoutBG_Frame_16
+      frameIndex: 16
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: b4e276fd253d95945afbbc68e912ee89
+    - name: TornadoStatic_96x96_WithoutBG_Frame_17
+      frameIndex: 17
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 02699ec3ba596d04098c359e7931aee9
+    - name: TornadoStatic_96x96_WithoutBG_Frame_18
+      frameIndex: 18
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 0411786a2a4388445b37e45229dd969e
+    - name: TornadoStatic_96x96_WithoutBG_Frame_19
+      frameIndex: 19
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 8037564b2d82ff1439cf4a4900e1f7f3
+    - name: TornadoStatic_96x96_WithoutBG_Frame_20
+      frameIndex: 20
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 9a5e33847bda480478da3f62b123078f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_21
+      frameIndex: 21
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 379c415ecf49db9459463a210797d8e1
+    - name: TornadoStatic_96x96_WithoutBG_Frame_22
+      frameIndex: 22
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 612b0ab4154169045b50541d6760faa7
+    - name: TornadoStatic_96x96_WithoutBG_Frame_23
+      frameIndex: 23
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 91f4ea95b6284c648b48bcccab2acbdb
+    - name: TornadoStatic_96x96_WithoutBG_Frame_24
+      frameIndex: 24
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: f237998d2b539b148834f9598a87cb6f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_25
+      frameIndex: 25
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 741cac44b2777ba4bb463436d9988d4f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_26
+      frameIndex: 26
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: a3a85743705f9ed4ea34cc174fd44977
+    - name: TornadoStatic_96x96_WithoutBG_Frame_27
+      frameIndex: 27
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: df5809337d516be468d79bf045ba9193
+    - name: TornadoStatic_96x96_WithoutBG_Frame_28
+      frameIndex: 28
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 1608fbff84a032646aba9537174e96af
+    - name: TornadoStatic_96x96_WithoutBG_Frame_29
+      frameIndex: 29
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: b9831b086e1e450448791023e9eb9bbd
+    - name: TornadoStatic_96x96_WithoutBG_Frame_30
+      frameIndex: 30
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 16b9c0fc4686eb94c90e6ca132df8083
+    - name: TornadoStatic_96x96_WithoutBG_Frame_31
+      frameIndex: 31
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: aff0e3e1ba8d38040b490ad1aa6b0a58
+    - name: TornadoStatic_96x96_WithoutBG_Frame_32
+      frameIndex: 32
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 9c0222668b8357a409f2748846911e89
+    - name: TornadoStatic_96x96_WithoutBG_Frame_33
+      frameIndex: 33
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 42fac1491f41b0e4eb04640257012bf4
+    - name: TornadoStatic_96x96_WithoutBG_Frame_34
+      frameIndex: 34
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 1ee133df68744494b8f4f69194768a1b
+    - name: TornadoStatic_96x96_WithoutBG_Frame_35
+      frameIndex: 35
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 2f466c96fc86ba245abece41c6b13137
+    - name: TornadoStatic_96x96_WithoutBG_Frame_36
+      frameIndex: 36
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: b4cd3e43c1866a94692351a1cc0469ed
+    - name: TornadoStatic_96x96_WithoutBG_Frame_37
+      frameIndex: 37
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 8c6d7b6575605ba4690c99b1fc9b9da2
+    - name: TornadoStatic_96x96_WithoutBG_Frame_38
+      frameIndex: 38
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 923133be8d5c3fc4d90f3bfdf8bb5677
+    - name: TornadoStatic_96x96_WithoutBG_Frame_39
+      frameIndex: 39
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: bccff368d1f16884796e360d84b9a24f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_40
+      frameIndex: 40
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 570ce031cdc1f5641898f351e6fd484b
+    - name: TornadoStatic_96x96_WithoutBG_Frame_41
+      frameIndex: 41
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 7d56120b299285e4ca2769fdc1588806
+    - name: TornadoStatic_96x96_WithoutBG_Frame_42
+      frameIndex: 42
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: cab4de9012cdb664bb9f3f73c00695c3
+    - name: TornadoStatic_96x96_WithoutBG_Frame_43
+      frameIndex: 43
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 30723fdadff713c429500daec5b0f290
+    - name: TornadoStatic_96x96_WithoutBG_Frame_44
+      frameIndex: 44
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 422281674c8e1f44b9437589f3525fcf
+    - name: TornadoStatic_96x96_WithoutBG_Frame_45
+      frameIndex: 45
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 6292652a891e5a24092b81c7c2d0cf58
+    - name: TornadoStatic_96x96_WithoutBG_Frame_46
+      frameIndex: 46
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 8d25ef74624d1c84298b446fa64e254e
+    - name: TornadoStatic_96x96_WithoutBG_Frame_47
+      frameIndex: 47
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 7c6c7f0a4e68c9e40bb2b9eca06b8707
+    - name: TornadoStatic_96x96_WithoutBG_Frame_48
+      frameIndex: 48
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 6c6a5a92127e83b44900c12f1cbdd4de
+    - name: TornadoStatic_96x96_WithoutBG_Frame_49
+      frameIndex: 49
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 7fda51fd85022ea4f81e2341ab4fc361
+    - name: TornadoStatic_96x96_WithoutBG_Frame_50
+      frameIndex: 50
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 12b022c9b743866419fe161d0a1e26c1
+    - name: TornadoStatic_96x96_WithoutBG_Frame_51
+      frameIndex: 51
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 4e4d3c92e18d873418868658b862962f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_52
+      frameIndex: 52
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 411d49101161bc5498cadb5c2ec2656e
+    - name: TornadoStatic_96x96_WithoutBG_Frame_53
+      frameIndex: 53
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 726796f2fc1a435478289ee82c55c622
+    - name: TornadoStatic_96x96_WithoutBG_Frame_54
+      frameIndex: 54
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 4d76e49ba852a4c4fab41f7445edc4dd
+    - name: TornadoStatic_96x96_WithoutBG_Frame_55
+      frameIndex: 55
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: df4c293ea0bdf4b4ba65587291005f7c
+    - name: TornadoStatic_96x96_WithoutBG_Frame_56
+      frameIndex: 56
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: e194fc59dfb215240b8be58f3ca72d8d
+    - name: TornadoStatic_96x96_WithoutBG_Frame_57
+      frameIndex: 57
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 369eb532ba8b7044daf77cac99ac4567
+    - name: TornadoStatic_96x96_WithoutBG_Frame_58
+      frameIndex: 58
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 8447c735d062ad04592ffeb55f77c7b6
+    - name: TornadoStatic_96x96_WithoutBG_Frame_59
+      frameIndex: 59
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: a5f8b77152d618345b46365d79ee4be2
+    - name: TornadoStatic_96x96_WithoutBG_Frame_60
+      frameIndex: 60
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 41565fe8896ae5b46a6298d7ee319fa8
+    - name: TornadoStatic_96x96_WithoutBG_Frame_61
+      frameIndex: 61
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: e26e0126660ebf649861516bf88fcfbc
+    - name: TornadoStatic_96x96_WithoutBG_Frame_62
+      frameIndex: 62
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 417bf3749032d9946b31d02acd597915
+    - name: TornadoStatic_96x96_WithoutBG_Frame_63
+      frameIndex: 63
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 0ed0ee3eede9c01468eaf0ecd7de44c9
+    - name: TornadoStatic_96x96_WithoutBG_Frame_64
+      frameIndex: 64
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 590411ae7fceff844af131abf705bf89
+    - name: TornadoStatic_96x96_WithoutBG_Frame_65
+      frameIndex: 65
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 75ba813a15694fc458d9bc21507a4ee3
+    - name: TornadoStatic_96x96_WithoutBG_Frame_66
+      frameIndex: 66
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 102cf24e219dbc44d9b44ee1017f0a5d
+    - name: TornadoStatic_96x96_WithoutBG_Frame_67
+      frameIndex: 67
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 20bace3b0c00752488990a47ae6c2195
+    - name: TornadoStatic_96x96_WithoutBG_Frame_68
+      frameIndex: 68
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 1fef8b662afab4642b0b2be98eeadb08
+    - name: TornadoStatic_96x96_WithoutBG_Frame_69
+      frameIndex: 69
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 0d0e276f0328bea499caeb38a7da3f31
+    - name: TornadoStatic_96x96_WithoutBG_Frame_70
+      frameIndex: 70
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 6f85d0eeba94bfc4e84b2d11cff6531a
+    - name: TornadoStatic_96x96_WithoutBG_Frame_71
+      frameIndex: 71
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 4857c14ff0468a1469a4c34bea9f88a4
+    - name: TornadoStatic_96x96_WithoutBG_Frame_72
+      frameIndex: 72
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 9d79005e44cfec24ebe4a80ac54896e3
+    - name: TornadoStatic_96x96_WithoutBG_Frame_73
+      frameIndex: 73
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: cf824952e194f5d49ab42f9b04e8817f
+    - name: TornadoStatic_96x96_WithoutBG_Frame_74
+      frameIndex: 74
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 65e062bdc45fd8248ad9cb113969cddb
+    - name: TornadoStatic_96x96_WithoutBG_Frame_75
+      frameIndex: 75
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: db307e6775b99e64d9417fe219911301
+    - name: TornadoStatic_96x96_WithoutBG_Frame_76
+      frameIndex: 76
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 9f34310420a91c343b278b82256aaf7c
+    - name: TornadoStatic_96x96_WithoutBG_Frame_77
+      frameIndex: 77
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: d6081f3f9b8e4f24399e2c580796b02c
+    - name: TornadoStatic_96x96_WithoutBG_Frame_78
+      frameIndex: 78
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 1836ca67da613e746827bf2e4950b771
+    - name: TornadoStatic_96x96_WithoutBG_Frame_79
+      frameIndex: 79
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: b6c97fe94c541b6428cbca8c3bcd0e28
+    - name: TornadoStatic_96x96_WithoutBG_Frame_80
+      frameIndex: 80
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 11e2114a682d23a48b52ed5dcf2634ff
+    - name: TornadoStatic_96x96_WithoutBG_Frame_81
+      frameIndex: 81
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 7645895acce3f4b4dbf7b7c6f4905265
+    - name: TornadoStatic_96x96_WithoutBG_Frame_82
+      frameIndex: 82
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 67455c2f4a48a7841b855a4ac93752a7
+    - name: TornadoStatic_96x96_WithoutBG_Frame_83
+      frameIndex: 83
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 86a103f5424e24a409f9d0dfcb6d1a52
+    - name: TornadoStatic_96x96_WithoutBG_Frame_84
+      frameIndex: 84
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 71dbbf16b7ff480438b96328db7c4d23
+    - name: TornadoStatic_96x96_WithoutBG_Frame_85
+      frameIndex: 85
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 0cd25c33aad85de43916a243c2530903
+    - name: TornadoStatic_96x96_WithoutBG_Frame_86
+      frameIndex: 86
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: d7180ed07a0adda4aadc5443a2cf6771
+    - name: TornadoStatic_96x96_WithoutBG_Frame_87
+      frameIndex: 87
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: 532b6cc3964e14f438ef6fa58151a2fd
+    - name: TornadoStatic_96x96_WithoutBG_Frame_88
+      frameIndex: 88
+      additiveSortOrder: 0
+      cellRect:
+        x: -10
+        y: -21
+        width: 133
+        height: 133
+      spriteId: b5d0f5099773b074d95328c98fb69bbc
+    linkedCells: []
+    parentIndex: -1
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: WebGL
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  generatePhysicsShape: 0
+  secondarySpriteTextures: []
+  spritePackingTag: 
+  canvasSize: {x: 96, y: 96}

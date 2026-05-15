@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project baseDir="." outputDir="Obfuscated">
+
+  <module path="../../Helper/Helper/bin/Release/net472/Helper.dll" />
+
+  <rule pattern="true" inherit="false">
+    <protection id="constants" />
+    <protection id="rename" />
+    <!--<protection id="ctrl flow" />-->
+    <protection id="ref proxy" />
+    
+    <!--<protection id="anti debug" />
+    <protection id="anti ildasm" />-->
+    
+    <!--<protection id="invalid metadata" />
+    <protection id="anti dump" />
+    <protection id="anti tamper" />
+    <protection id="resources" />-->
+  </rule>
+</project>
